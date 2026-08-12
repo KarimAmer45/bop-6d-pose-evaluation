@@ -1,0 +1,8 @@
+.git
+.venv
+artifacts
+data/lmo
+data/archives
+__pycache__
+*.pyc
+

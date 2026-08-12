@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: python -m pip install --upgrade pip
+      - run: pip install -e ".[dev]"
+      - run: ruff check .
+      - run: mypy
+      - run: pytest --cov=pose_bench --cov-report=term-missing
+      - run: pose-eval demo --output artifacts/ci-demo
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fixture-report
+          path: artifacts/ci-demo
+

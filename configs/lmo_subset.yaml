@@ -1,0 +1,21 @@
+# Pose-only evaluation using ground-truth visible masks/detections.
+dataset:
+  path: data/lmo
+  split: test
+  scene_ids: [2]
+  object_ids: [1, 5, 6, 8, 9, 10, 11, 12]
+  max_images: 50
+
+estimator: geometric_icp
+output_dir: artifacts/lmo_cpu
+seed: 7
+
+geometric_icp:
+  voxel_size_mm: 5.0
+  normal_radius_mm: 10.0
+  feature_radius_mm: 25.0
+  ransac_distance_mm: 7.5
+  icp_distance_mm: 5.0
+  ransac_iterations: 50000
+  ransac_confidence: 0.999
+  omp_num_threads: 1

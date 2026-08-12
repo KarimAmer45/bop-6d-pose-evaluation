@@ -1,0 +1,28 @@
+{
+  "dataset": "lmo",
+  "license": "CC BY-SA 4.0",
+  "source": "https://bop.felk.cvut.cz/datasets/",
+  "archives": [
+    {
+      "name": "lmo_base.zip",
+      "url": "https://huggingface.co/datasets/bop-benchmark/lmo/resolve/main/lmo_base.zip",
+      "extract_to": ".",
+      "size_bytes": 5684,
+      "sha256": "d0e99cf6ab1acef7040a56ddf1f5b3d486449ef7b9927ce7898a62b07dee08e2"
+    },
+    {
+      "name": "lmo_models.zip",
+      "url": "https://huggingface.co/datasets/bop-benchmark/lmo/resolve/main/lmo_models.zip",
+      "extract_to": "lmo",
+      "size_bytes": 5367178,
+      "sha256": "48e4cbe0aac6c2d2da03339d5110496b2fb1201a16043f9e04ae85a5022a7842"
+    },
+    {
+      "name": "lmo_test_bop19.zip",
+      "url": "https://huggingface.co/datasets/bop-benchmark/lmo/resolve/main/lmo_test_bop19.zip",
+      "extract_to": "lmo",
+      "size_bytes": 117550985,
+      "sha256": "42d7a15f317476ca3980ee7ec0344b691cbadc796835f0b14f72c89a1dcec421"
+    }
+  ]
+}

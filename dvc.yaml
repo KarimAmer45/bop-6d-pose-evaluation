@@ -1,0 +1,9 @@
+stages:
+  download-lmo:
+    cmd: python scripts/download_bop.py --manifest data/manifest.json --output data
+    deps:
+      - scripts/download_bop.py
+      - data/manifest.json
+    outs:
+      - data/lmo
+

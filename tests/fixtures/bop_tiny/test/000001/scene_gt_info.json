@@ -1,0 +1,12 @@
+{
+  "0": [
+    {
+      "bbox_obj": [1, 1, 2, 2],
+      "bbox_visib": [1, 1, 2, 2],
+      "px_count_all": 4,
+      "px_count_valid": 4,
+      "px_count_visib": 4,
+      "visib_fract": 1.0
+    }
+  ]
+}
