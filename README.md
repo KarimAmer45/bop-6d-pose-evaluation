@@ -199,17 +199,17 @@ then uploads the fixture report. Seeds are fixed in YAML and echoed in results.
 - No SOTA, leaderboard equivalence, detector quality, ROS 2 integration, multi-dataset,
   multi-GPU, or unmeasured embedded-hardware claim is made.
 
-## DLR requirement mapping
+## Feature summary
 
-| Computer Vision & Robotics Infrastructure need | Evidence in this repository |
+| Capability | Evidence in this repository |
 |---|---|
 | Evaluate 6D pose | Native ADD/ADD-S, rotation/translation, AUC, and 5 cm / 5° metrics |
 | Implement, test, and adapt methods | Typed, model-agnostic `PoseEstimator` plus two concrete adapters |
 | Integrate new methods | One class implementing one stable method signature |
-| Bridge research code to testbeds | Deterministic CLI, Docker, CI, typed YAML config, and pytest |
+| Reproducible pipeline | Deterministic CLI, Docker, CI, typed YAML config, and pytest |
 | Curate and version-control datasets | BOP loader, verified manifest/downloader, gitignore, and DVC stage |
 | Performance analytics | Per-stage measured latency in JSON, CSV, plot, and HTML |
-| Python/OpenCV research ecosystem | NumPy/SciPy/Open3D Python implementation with BOP/OpenCV coordinates |
+| Python ecosystem | NumPy/SciPy/Open3D implementation with BOP/OpenCV coordinates |
 | Linux and git delivery | Python 3.11 slim image and GitHub Actions Linux workflow |
 
 ## Repository map
